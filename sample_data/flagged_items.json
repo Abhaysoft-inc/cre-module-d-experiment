@@ -1,0 +1,16 @@
+[
+    {
+        "id": "item_001",
+        "text": "JWTs must not be stored in localStorage due to XSS risks.",
+        "suggested_cre": "CRE-342",
+        "confidence": 0.62,
+        "source": "owasp/wstg"
+    },
+    {
+        "id": "item_002",
+        "text": "MD5 is no longer considered secure for password hashing.",
+        "suggested_cre": "CRE-118",
+        "confidence": 0.91,
+        "source": "owasp/asvs"
+    }
+]
